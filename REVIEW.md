@@ -35,4 +35,12 @@ Done on a shortened practice copy, not in the app itself. Reviewed in a voice co
 - **Own mistake, corrected:** `!=` was changed to `is not` on the way. The output was still right, but only by chance: with text read from a JSON file, `is not` gives a false alarm. Changed back to `!=` after the reason was explained.
 - **Practice change:** wrote a loop that lists each email with its kind, from a dictionary of answers. It is not in the app.
 
-Not reviewed yet: the rest of `checks.py` (summary length, made-up names and phone numbers) and all other files.
+## 2026-12-31: `checks.py`, made-up names and phone numbers, and the summary length
+
+Done on a shortened practice copy, not in the app itself. Reviewed in a voice conversation with the AI assistant.
+
+- **Read and predicted:** which fields `made_up` reports for three answers. All three were right, after questions about what `continue` and `append` do. A missing field (`None`) is skipped, because it is not a mistake.
+- **Practice bug:** a practice function, `safe_phone`, checked on purpose whether the name is in the email, instead of the phone. Found by reading, before running it, then fixed. The app never had this bug.
+- **Practice change:** wrote a loop that finds emails whose summary is longer than the limit, with help on using `len` inside `if`. It is not in the app, which has its own check.
+
+Not reviewed yet: the parts of `checks.py` that check whether a value is text (`isinstance`, `strip`), and all other files.
